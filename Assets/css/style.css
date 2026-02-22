@@ -1,0 +1,1622 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway', sans-serif;
+}
+/* ------------- Menú -------------*/
+.menu1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 10vh;
+    background: linear-gradient(180deg, rgba(0, 51, 102, 0.8), rgba(0, 119, 182, 0.7), rgba(173, 216, 230, 0.6));
+    backdrop-filter: blur(8px);
+    box-shadow: 0 1px 10px 0px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content:center;
+    align-items:center;
+    z-index: 1000;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    width: 75%;
+    justify-content:space-between;
+    align-items:center;
+    margin: 0;
+    padding: 0;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 20px;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #ffea00;
+}
+
+#logoimg {
+    height: 9vh;
+    width: auto;
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+    border-radius: 10px;
+}
+
+.menu li:first-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+}
+
+.menu li:first-child:hover #logoimg {
+    transform: scale(1.05);
+}
+/* ---------------- Fin Menú ---------------*/
+/* ---------------- Submenú ----------------*/
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    transform: translateY(5px);
+    background: linear-gradient(90deg, rgba(0, 119, 182, 0.75), rgba(173, 216, 230, 0.65));
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    padding: 10px 0;
+    list-style: none;
+    min-width: 200px;
+    z-index: 1001;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.submenu li {
+    padding: 8px 20px;
+}
+.submenu li:first-child {
+    padding-right: 45%;
+}
+
+.submenu li a {
+    color: #fff;
+    display: block;
+    padding: 8px 20px;
+}
+
+.submenu li a:hover {
+    color: #ffea00;
+}
+
+.menu li:hover .submenu {
+    display: block;
+}
+/* ---------------- FinSubmenú ------------*/
+/* ---------------- Footer ----------------*/
+.footer {
+    position: relative;
+    bottom: 0;
+    right: 0;
+    height: 10vh;
+    width: 100%;
+    align-items: center;
+    background-color: #222;
+    color: #fff;
+}
+
+.footer-top {
+    background: linear-gradient(180deg, rgba(173, 216, 230, 0.65),rgba(0, 119, 182, 0.75),rgba(0, 51, 102, 0.85));
+    backdrop-filter: blur(8px);
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-hashtag {
+    color: #fff;
+    font-weight: 500;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.footer-social a {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 22px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #44ccf5;
+    transform: scale(1.2);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 50px 10%;
+    flex-wrap: wrap;
+    background-color: #2a2a2a;
+}
+
+.footer-logo {
+    flex: 1;
+    min-width: 250px;
+    text-align: center;
+}
+
+#footer-logo {
+    height: 80px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.footer-logo p {
+    font-size: 15px;
+    color: #ccc;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-around;
+    flex: 2;
+    gap: 40px;
+    min-width: 400px;
+}
+
+.footer-links h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 6px;
+}
+
+.footer-links ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #44ccf5;
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    text-align: center;
+    padding: 15px 10px;
+    background-color: #1a1a1a;
+    font-size: 14px;
+}
+
+.footer-bottom ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-bottom ul li a {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom ul li a:hover {
+    color: #44ccf5;
+}
+.footer-social-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.footer-social-column a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ccc;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-social-column a img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    border-radius: 4px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.footer-social-column a span {
+    font-size: 15px;
+    color: #ccc;
+    transition: color 0.3s ease;
+}
+
+.footer-social-column a:hover img {
+    transform: scale(1.1);
+}
+
+.footer-social-column a:hover span {
+    color: #44ccf5;
+}
+/* ---------------- FinFooter ----------------*/
+/* ---------------- Index ----------------*/
+/* ---------------- Sección1 ----------------*/
+.cont1 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 70vh;
+    text-align: center;
+    overflow: hidden;
+    color: #fff;
+}
+
+.cont1::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    animation: fondo-carrusel 30s infinite ease-in-out;
+    z-index: -1;
+}
+
+.cont1::after {
+    content: "";
+    position: absolute;
+    background: rgba(0, 0, 0, 0.35);
+    inset: 0;
+    z-index: -1;
+}
+
+.texto1 h1 {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    font-size: 2.8rem;
+    font-weight: 600;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+    line-height: 1.4;
+    z-index: 1;
+    max-width: 100%;
+}
+@keyframes fondo-carrusel {
+    0% {
+        background-image: url("../img/fondo.jpg");
+        transform: scale(1);
+    }
+    20% {
+        background-image: url("../img/fondo.jpg");
+        transform: scale(1.05);
+    }
+
+    25% {
+        background-image: url("../img/fondo3.jpg");
+        transform: scale(1);
+    }
+    45% {
+        background-image: url("../img/fondo3.jpg");
+        transform: scale(1.05);
+    }
+
+    50% {
+        background-image: url("../img/fondo4.jpg");
+        transform: scale(1);
+    }
+    70% {
+        background-image: url("../img/fondo4.jpg");
+        transform: scale(1.05);
+    }
+
+    75% {
+        background-image: url("../img/fondo2.jpg");
+        transform: scale(1);
+    }
+    95% {
+        background-image: url("../img/fondo2.jpg");
+        transform: scale(1.05);
+    }
+
+    100% {
+        background-image: url("../img/fondo.jpg");
+        transform: scale(1);
+    }
+}
+/* ---------------- FinSección1 ----------------*/
+/* ---------------- Sección2 ----------------*/
+.cont2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(216, 229, 233, 0.40);
+    padding-top: 3%;
+    padding-bottom: 3%;
+    width: 100%;
+    text-align: center;
+}
+
+.cont2 h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #022649f1;
+    margin-bottom: 3%;
+}
+
+.sub-cont1 {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    width: 100%;
+}
+
+.sub-cont2 {
+    position: relative;
+    width: 320px;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sub-cont2:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.sub-cont2 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.6s ease, transform 0.6s ease, filter 0.6s ease;
+}
+
+.contenido1 {
+    position: absolute;
+    inset: 0;
+    font-size: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem;
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0s ease, transform 0.6s ease;
+}
+
+.contenido1 h3 {
+    font-size: 1.3rem;
+    color: #004b80;
+    margin-bottom: 2rem;
+}
+
+.contenido1 p {
+    font-size: 1rem;
+    color: #333;
+    line-height: 1.6;
+}
+
+.sub-cont2:hover img {
+    opacity: 0;
+    transform: scale(1.1);
+    filter: blur(3px);
+}
+
+.sub-cont2:hover .contenido1 {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ---------------- FinSección2 ----------------*/
+/* ---------------- Sección3 ----------------*/
+.cont3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(216, 229, 233, 0.40);
+    padding-top: 3%;
+    padding-bottom: 3%;
+    width: 100%;
+    text-align: center;
+    gap: 20px;
+
+}
+
+.sub-cont3{
+    display: flex;
+    flex-direction: row;
+    width: 70%;
+    align-items: center;
+    justify-content: center;
+    gap: 1%;
+    height: 40vh;
+}
+.sub-cont3:nth-child(2), .sub-cont3:nth-child(4){
+    flex-direction: row-reverse;
+}
+.sub-cont3:nth-child(5){
+    flex-direction: column;
+    gap: 2%;
+    height: 60vh;
+}
+
+.sub-cont3 img{
+  width: 100%;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.datoscont3{
+    width: 75%;
+    display: flex;
+    text-align: center;
+    background-color: rgb(128, 128, 128);
+    border-radius: 20px;
+    height: 100%;
+    flex-direction: column;
+    justify-content: center;
+}
+#Oceania{
+    width: 100%;
+    display: flex;
+    text-align: center;
+    height: 15vh;
+    border-radius: 20px;
+    flex-direction: column;
+    justify-content: center;
+}
+.datoscont3 h3{
+    margin-bottom: 20px;
+    color: #004b80;
+    font-size: larger;
+}
+
+.datoscont3 p{
+    padding: 5%;
+    font-size: medium;
+    line-height: 1.5;
+    font-weight: 200;
+}
+#Oceania h3{
+    margin-bottom: 0;
+    padding-top: 3%;
+}
+
+#Oceania p{
+    padding-left: 3%;
+    padding-right: 3%;
+    padding-top: 1%; 
+    font-size: medium;
+    line-height: 1.5;
+    font-weight: 200;
+}
+
+.img-box {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden; 
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+.img-title {
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s ease;
+ }
+
+.img-title.right {
+  left: auto;
+  right: 15px;
+}
+
+.img-box:hover .img-title {
+  background-color: rgba(226, 226, 226, 0.8);
+  color: #1a1a1a;
+}
+
+#Africa{
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.788),rgba(255, 235, 194, 0.65),rgba(255, 199, 96, 0.65));
+}
+#Europa{
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.788),rgba(200, 255, 175, 0.65),rgba(133, 255, 96, 0.65));
+}
+#Asia{
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.788),rgba(250, 170, 217, 0.65),rgba(253, 93, 213, 0.897));
+}
+#America{
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.788),rgba(255, 218, 187, 0.65),rgba(255, 160, 96, 0.65));
+}
+#Oceania{
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.788),rgba(187, 224, 255, 0.65),rgba(96, 191, 255, 0.65));
+}
+/* ---------------- FinSección3 ----------------*/
+/* ---------------- Sección4 ----------------*/
+.cont4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(216, 229, 233, 0.40);
+    padding: 3% 0;
+    width: 100%;
+    font-family: 'Raleway', sans-serif;
+}
+
+.sub-cont4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    background-color: rgba(182, 191, 194, 0.65);
+    border-radius: 40px;
+    padding: 2rem;
+}
+
+.sub-cont4 h2 {
+    color: #000;
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sub-cont4Column {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    width: 100%;
+    flex-wrap: wrap;
+    margin-bottom: 1.5%;
+    margin-left: 5%;
+}
+
+.imgViajero {
+    flex: 1 1 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.imgViajero img {
+    width: 100%;
+    height: 100%;
+    border-radius: 25px;
+    object-fit: cover;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.sub-cont4Row {
+    flex: 1 1 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.5;
+    font-size: 1.05rem;
+    text-align: center;
+    color: #000;
+}
+
+.sub-cont4Row .texto4 p {
+    margin-bottom: 1rem;
+}
+
+.estrellas {
+    font-size: 1.3rem;
+    color: #000;
+}
+
+.boton {
+    background-color: rgb(30, 0, 199);
+    border-radius: 30px;
+    width: 50%;
+    padding: 12px;
+    margin-top: 1.5rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.boton a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    width: 100%;
+}
+
+.boton:hover {
+    background-color: rgb(50, 20, 250);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+/* ---------------- FinSección4 ----------------*/
+/* ---------------- FinIndex ----------------*/
+/* ---------------- Destinos ----------------*/
+/* ---------------- Europa ----------------*/
+/* ---------------- Sección1D ----------------*/
+.cont1D {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("../img/castillo.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 70vh;
+    text-align: center;
+    overflow: hidden;
+    color: #fff;
+}
+.texto1D h1 {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+    font-size: 2.8rem;
+    font-weight: 600;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+    line-height: 1.4;
+    z-index: 1;
+    max-width: 100%;
+}
+/* ---------------- FinSección1D ----------------*/
+/* ---------------- Sección2D ----------------*/
+.cont2D {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(204, 230, 187, 0.40);
+    padding-top: 3%;
+    padding-bottom: 1%;
+    width: 100%;
+    height: 20vh;
+    text-align: center;
+}
+.texto2D {
+    width: 50%;
+    background: #ffffffcc;
+    line-height: 1.5;
+    font-weight: 400;
+    font-size: 1rem;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    color: #333;
+    padding: 0.5%;
+}
+.texto2D h2{
+    font-size: 1.8rem;
+    color: #022649f1;
+    padding-top: 1%;
+}
+.texto2D p{
+    padding: 1%;
+}
+.texto2D h3{
+    padding-bottom: 1%;
+    color: #022649f1;
+}
+/* ---------------- FinSección2D ----------------*/
+/* ---------------- Sección3D ----------------*/
+.cont3D {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(204, 230, 187, 0.40);
+    padding-top: 3%;
+    padding-bottom: 3%;
+    width: 100%;
+    text-align: center;
+}
+.paisesRow{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-bottom: 2%;
+    width: 100%;
+}
+.paisesColumn{
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    height: 380px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    margin-left: 3%;
+}
+
+.paisesColumn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.paisesColumn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.6s ease, transform 0.6s ease, filter 0.6s ease;
+}
+
+.infoD {
+    position: absolute;
+    inset: 0;
+    font-size: small;
+    line-height: 1.5;
+    background-color: rgba(255, 255, 255, 0.9);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem;
+    opacity: 0;
+    transform: translateY(-100%);
+    transition: opacity 0s ease, transform 0.6s ease;
+}
+
+.infoD h3 {
+    font-size: 1.3rem;
+    color: #004b80;
+    margin-bottom: 3%;
+}
+
+.infoD span {
+    color: #333;
+}
+
+.paisesColumn:hover img {
+    opacity: 0;
+    transform: scale(1.1);
+    filter: blur(3px);
+}
+
+.paisesColumn:hover .infoD {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ---------------- FinSección3D ----------------*/
+/* ---------------- Sección4D ----------------*/
+.cont4D {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    background-color: rgba(204, 230, 187, 0.40);
+    width: 100%;
+    height: 100%;
+}
+
+.subcont4D1 {
+    flex: 1 1 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(200deg, rgba(173, 216, 230, 0.65),rgba(0, 119, 182, 0.75),rgba(0, 51, 102, 0.85));
+    color: #fff;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.3);
+    margin-bottom: 2%;
+}
+
+.subcont4D1 span {
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.subcont4D2 {
+    flex: 2 1 600px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.ventajasD {
+    flex: 1 1 30%;
+    list-style: none;
+    background: #ffffffcc;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ventajasD:hover {
+    transform: translateY(-5px);                
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+                          
+.ventajasD {                                                     
+    color: #04386d;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.ventajasD li {
+    margin-top: 0.8rem;
+    font-size: 1rem;
+    font-weight: 400;
+    color: #333;
+    line-height: 1.5;
+    padding-left: 1rem;
+    position: relative;
+}
+
+.ventajasD li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #0078d4;
+    font-weight: bold;
+}
+/* ---------------- FinSección3D ----------------*/
+/* ---------------- FinEuropa ----------------*/
+/* ---------------- África ----------------*/
+#fondoAfrica1{
+    background-image: url("../img/sabana.jpg");
+}
+#fondoAfrica2,
+#fondoAfrica3,
+#fondoAfrica4{
+    background-color: rgba(229, 230, 187, 0.50);
+}
+/* ---------------- FinÁfrica ----------------*/
+/* ---------------- Asia ----------------*/
+#fondoAsia1{
+    background-image: url("../img/temploasia.jpeg");
+}
+#fondoAsia2,
+#fondoAsia3,
+#fondoAsia4{
+    background-color: rgba(230, 187, 222, 0.40);
+}
+/* ---------------- FinAsia ----------------*/
+/* ---------------- América ----------------*/
+#fondoAmerica1{
+    background-image: url("../img/rocas.jpg");
+}
+#fondoAmerica2,
+#fondoAmerica3,
+#fondoAmerica4{
+    background-color: rgba(230, 193, 187, 0.40);
+}
+/* ---------------- FinAmérica ----------------*/
+/* ---------------- Oceanía ----------------*/
+#fondoOceania1{
+    background-image: url("../img/agua.jpg");
+}
+#fondoOceania2,
+#fondoOceania3,
+#fondoOceania4{
+    background-color: rgba(187, 224, 230, 0.70);
+}
+/* ---------------- FinOceanía ----------------*/
+/* ---------------- FinDestinos ----------------*/
+/* ---------------- Reserva ----------------*/
+.cont1R {
+  background: url("../img/reserva.jpg") no-repeat center center/cover;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.subcont1R {
+  background-color: rgba(216, 229, 233, 0.90);
+  border-radius: 20px;
+  padding: 3rem 4rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 50%;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.reservaForm h2 {
+  font-size: 2rem;
+  color: #022649f1;
+  margin-bottom: 1.5rem;
+}
+
+.reservaForm label {
+  display: block;
+  text-align: left;
+  font-weight: 600;
+  margin-top: 1rem;
+  color: #022649f1;
+}
+
+.reservaForm input,
+.reservaForm select {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 0.5rem;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #fdfdfd;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+  box-sizing: border-box;
+  appearance: none;
+}
+
+.reservaForm select {
+  background-image: linear-gradient(45deg, transparent 50%, #0067a3 50%),
+                    linear-gradient(135deg, #0067a3 50%, transparent 50%);
+  background-position: calc(100% - 18px) center, calc(100% - 13px) center;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  padding-right: 30px;
+}
+
+.reservaForm input:focus,
+.reservaForm select:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 103, 163, 0.5);
+  transform: scale(1.02);
+}
+
+.reservaForm button {
+  margin-top: 2rem;
+  background-color: #0067a3;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.reservaForm button:hover {
+  background-color: #0096d6;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+  transform: translateY(-2px);
+}
+/* ---------------- FinReserva ----------------*/
+
+/* ---------------- QSOmos ----------------*/
+
+.cont1Q {
+    background-image: url('../../Assets/img/FondoQ.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.texto1Q h1 {
+    color: #ffffff;
+    font-size: 2.8rem;
+    font-weight: 600;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 1);
+    line-height: 1.4;
+    max-width: 100%;
+}
+
+.texto1Q h4 {
+    color: #ffffff; 
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 1);
+
+}.cont2Q {
+    background-color: #f8f8f8;
+    padding: 60px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.IntroImgQ{
+
+    background-size: cover;
+    background-position: center;
+}
+
+.IntroQ {
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.His1Q {
+    flex: 1;
+    min-width: 300px;
+    line-height: 1.8;
+    color: #333;
+    font-size: 1.1em;
+}
+
+.His1Q h1 {
+    font-size: 2.5em;
+    color: #007bff;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #ffcc00;
+    padding-bottom: 5px;
+}
+
+.IntroImgQ {
+    flex: 1;
+    min-width: 300px;
+    height: 500px;
+    background-color: #ccc;
+    background-image: url();
+    background-size: cover;
+    background-position: 76% center;
+    border-radius: 10px;
+    background-image: url("../img/ImgIntroQ.jpg");
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.cont3Q {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 70px 0;
+    background-color: #f8f8f8;
+}
+
+.bloqueQ3 {
+    display: flex;
+    gap: 40px;
+    flex-direction: row;
+}
+
+.ImgMisionQ, .ImgVisionQ {
+    display: flex;
+    width: 300px;
+    height: 390px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    cursor: pointer;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 15px;
+    overflow: hidden;
+}
+
+.ImgMisionQ {
+    background-image: url("../img/Mision.jpg");
+}
+
+.ImgVisionQ {
+    background-image: url("../img/Vision.avif");
+}
+
+.ImgMisionQ h3,
+.ImgVisionQ h3 {
+    position: relative;
+    z-index: 2;
+    transition: opacity 0.3s ease;
+    color: rgba(30, 83, 153, 0.6);
+}
+
+.MisionQ,
+.VisionQ {
+    position: absolute;
+    inset: 0;
+    background: rgba(35, 92, 177, 0.6); 
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.ImgMisionQ:hover h3,
+.ImgVisionQ:hover h3 {
+    opacity: 0;
+}
+
+.ImgMisionQ:hover .MisionQ,
+.ImgVisionQ:hover .VisionQ {
+    opacity: 1;
+}
+
+
+.cont4Q{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    gap: 40px;
+    padding: 70px 0;    
+    background-color: #f8f8f8;
+}
+
+.cajas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+.cajas h1 {
+    font-size: 1.3em;
+    color: #007bff; 
+    margin: 0;
+}
+
+.cont5Q {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 66%;
+    height: 60vh;
+    margin: 0 auto;     
+    padding: 70px 0; 
+    margin-bottom: 70px;    
+    text-align: center;
+    overflow: hidden;
+    color: #f8f8f8;
+    border-radius: 24px;     
+}
+
+
+.cont5Q::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-repeat: no-repeat;
+    animation: fondo-carruse2 16s infinite ease-in-out;
+    z-index: -2;
+    border-radius: inherit;
+}
+
+
+.cont5Q::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+    z-index: -1;
+    border-radius: inherit;
+}
+
+
+@keyframes fondo-carruse2 {
+    0% {
+        background-image: url("../img/CarruselQ1.jpg");
+    }
+    20% {
+        background-image: url("../img/CarruselQ1.jpg");
+    }
+
+    25% {
+        background-image: url("../img/CarruselQ2.jpg");
+    }
+    45% {
+        background-image: url("../img/CarruselQ2.jpg");
+    }
+
+    50% {
+        background-image: url("../img/CarruselQ3.jpg");
+    }
+    70% {
+        background-image: url("../img/CarruselQ3.jpg");
+    }
+
+    75% {
+        background-image: url("../img/CarruselQ4.jpg");
+    }
+    95% {
+        background-image: url("../img/CarruselQ4.jpg");
+    }
+
+    100% {
+        background-image: url("../img/CarruselQ1.jpg");
+    }
+}
+
+
+/* ---------------- Fin QSOmos ----------------*/
+/* ---------------- Ayuda ----------------*/
+.Cont1A {
+    background-color: #f4f7f9;
+    width: 100%;
+    margin-top: 10vh;
+}
+
+.SubCont1A {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    width: 100%;
+    min-height: 90vh;
+    align-items: stretch;
+}
+
+.SubCont1A img {
+    width:99%;
+    height: 95%;
+    object-fit: cover;
+    position: sticky;
+    top: 10vh;
+    max-height: 90vh;
+    margin: 5%;
+    padding-bottom: 2%;
+    border-radius: 20px;
+}
+
+.Preguntas {
+    padding: 40px 5%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #f4f7f9;
+}
+
+.Preguntas details {
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e1e8ed;
+    transition: all 0.3s ease;
+}
+
+.Preguntas2 {
+    list-style: none;
+    cursor: pointer;
+    padding: 20px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Preguntas2:hover {
+    background-color: #f0f9ff;
+    color: #87CEEB;
+}
+
+.TextoPreg {
+    padding: 0 20px 20px 20px;
+    color: #555;
+    line-height: 1.6;
+    text-align: left;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+
+/* ---------------- FinAyuda ----------------*/
+/* ---------------- IncioSesion ----------------*/
+
+#CojaGrandreInicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 10vh;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #003366 0%, #87CEEB 50%, #fff9c4 100%);
+    background-size: 200% 200%;
+    animation: gradientAnimation 10s ease infinite;
+}
+
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.CajaInicio {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+#InicioSesion {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    border-top: 6px solid #87CEEB;
+}
+
+#InicioSesion h2 {
+    color: #003366;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.CampoPerfil {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.CampoPerfil label {
+    font-weight: 600;
+    color: #003366;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.CampoPerfil input {
+    padding: 12px;
+    border: 2px solid #e1e8ed;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.CampoPerfil input:focus {
+    border-color: #87CEEB;
+    box-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
+}
+
+#SubmitPerfilCliente {
+    width: 100%;
+    padding: 14px;
+    background-color: #ffea00;
+    border: none;
+    border-radius: 10px;
+    color: #003366;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+#SubmitPerfilCliente:hover {
+    background-color: #ffd700;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 234, 0, 0.3);
+}
+/* ---------------- Fin IncioSesion ----------------*/
+/* ---------------- Login ----------------*/
+
+#ContenedorLoginPrincipal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 10vh;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #003366 0%, #87CEEB 50%, #fff9c4 100%);
+    background-size: 200% 200%;
+    animation: gradientAnimation 10s ease infinite;
+}
+
+#ContenedorLoginPrincipal .CajaInicio {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+#LoginForm {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    border-top: 6px solid #87CEEB;
+}
+
+#LoginForm h2 {
+    color: #003366;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.CampoPerfil {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.CampoPerfil label {
+    font-weight: 600;
+    color: #003366;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.CampoPerfil input {
+    padding: 12px;
+    border: 2px solid #e1e8ed;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.CampoPerfil input:focus {
+    border-color: #87CEEB;
+    box-shadow: 0 0 8px rgba(135, 206, 235, 0.4);
+}
+
+#SubmitLogin {
+    width: 100%;
+    padding: 14px;
+    background-color: #ffea00;
+    border: none;
+    border-radius: 10px;
+    color: #003366;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    margin-top: 10px;
+}
+
+#SubmitLogin:hover {
+    background-color: #ffd700;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 234, 0, 0.3);
+}
+
+#ContenedorLoginPrincipal a {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #003366;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+#ContenedorLoginPrincipal a:hover {
+    color: #0077b6;
+    text-decoration: underline;
+}
+/* ---------------- Fin Login ----------------*/
+/* ---------------- Vuelos ----------------*/
+.VuelosContenedor {
+    margin-top: 10vh; 
+    padding: 40px;
+    background-color: #bcd9ff;
+    min-height: 90vh;
+}
+
+/* Cabecera del Panel */
+.VueloHe {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #003566;
+    color: #ffffff;
+    padding: 20px 40px;
+    border-radius: 15px 15px 0 0;
+}
+
+.reloj {
+    font-family: 'Monaco', 'Consolas', monospace;
+    font-size: 1.8rem;
+    color: #ffd60a; 
+    letter-spacing: 3px;
+    background: #001d3d;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+.VuelosH1 {
+    margin: 0;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+}
+
+
+.TablaVuelos {
+    background-color: white;
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.TablaVuelos2 {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.TablaVuelos2 thead {
+    background-color: #90e0ef; /* Azul claro para la cabecera */
+    color: #003049;
+}
+
+.TablaVuelos2 th, .TablaVuelos2 td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #e0f2fe;
+}
+
+.TablaVuelos2 tbody tr:hover {
+    background-color: #e0f7fa; /* Efecto al pasar el ratón */
+    transition: background-color 0.3s;
+}
+
+.TablaVuelos2 td {
+    color: #333;
+    font-weight: 500;
+}
